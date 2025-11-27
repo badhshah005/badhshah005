@@ -18,6 +18,4 @@ I'm a **Software Engineer** passionate about open source and cloud computing.
 ### 📊 GitHub Stats
 ![badhshah005's Stats](https://github-readme-stats.vercel.app/api?username=badhshah005&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
 
-![badhshah005's Streak](https://github-readme-streak-stats.herokuapp.com/?user=badhshah005&theme=vue-dark&hide_border=true)
-
 ![badhshah005's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=badhshah005&theme=vue-dark&show_icons=true&hide_border=true&layout=compact)
